@@ -75,7 +75,7 @@ Build a maintainable, scalable, and extensible commerce platform that connects t
 | Testing            | Jest, Vitest, Playwright |
 | Infrastructure     | Docker, GitHub Actions   |
 
-*The technology stack represents the current architectural direction. Individual tools and versions will be validated during implementation.*
+_The technology stack represents the current architectural direction. Individual tools and versions will be validated during implementation._
 
 ## Architecture
 
@@ -169,4 +169,4 @@ No open-source license has been assigned. All rights are reserved by the reposit
 
 ---
 
-\<p align="center">   \<strong>Designed with maintainability, scalability, and real-world commerce workflows in mind.\</strong> \</p>
+\<p align="center"> \<strong>Designed with maintainability, scalability, and real-world commerce workflows in mind.\</strong> \</p>
